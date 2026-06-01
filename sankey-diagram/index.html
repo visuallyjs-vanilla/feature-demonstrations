@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+
+<head>
+	<link rel="stylesheet" href="../node_modules/@visuallyjs/browser-ui/css/visuallyjs.css">
+	<link rel="stylesheet" href="./app.css">
+</head>
+
+	<body>
+
+	<div id="canvas" style="width:100vw;height:100vh"></div>
+
+	<script type="importmap">
+                {
+                    "imports":{
+                        "@visuallyjs/browser-ui":"../node_modules/@visuallyjs/browser-ui/js/visuallyjs.browser-ui.esm.js",
+                        "app":"./app.js"
+                    }
+                }
+            </script>
+
+	<script type="module">
+        import { ready } from "@visuallyjs/browser-ui"
+        import App from "app"
+
+        ready(App)
+	</script>
+
+	</body>
+
+</html>
